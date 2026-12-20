@@ -1,0 +1,3 @@
+# Her satıra bir YouTube URL'si yaz
+https://www.youtube.com/watch?v=VIDEO_ID_1
+https://youtu.be/VIDEO_ID_2

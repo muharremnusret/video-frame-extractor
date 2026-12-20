@@ -1,6 +1,6 @@
 ## Usage
-1. Copy `links.txt.example` to `links.txt` and add one YouTube URL per line (or add URLs directly to the `links` list in `extract_frames.py` without using `links.txt`).
-2. Run the script:
+
+Add the YouTube links of the videos you want to `links.txt` (one URL per line) and run the script, or add them directly to the `links` list inside `extract_frames.py` and then run it:
 
 ```bash
 python extract_frames.py
